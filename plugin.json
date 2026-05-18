@@ -1,0 +1,14 @@
+{
+  "$schema": "https://cdn.skyvexsoftware.com/schemas/stratos-plugin.json",
+  "id": "skycrew-dispatch",
+  "type": "airline",
+  "name": "SkyCrew Dispatch",
+  "version": "1.0.1",
+  "description": "Dispatch briefing and booked-flight overview for FlightDeck OS SkyCrew inside Stratos.",
+  "author": {
+    "id": "flightdeck-os",
+    "name": "FlightDeck OS"
+  },
+  "icon_light": "assets/icon-light.svg",
+  "icon_dark": "assets/icon-dark.svg"
+}
